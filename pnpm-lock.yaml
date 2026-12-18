@@ -45,8 +45,8 @@ importers:
         specifier: ^11.7.1
         version: 11.8.0
       mocha-helpers:
-        specifier: ^11.0.1
-        version: 11.0.1
+        specifier: ^12.0.0
+        version: 12.1.0(mocha@11.8.0)
       monorepo-next:
         specifier: ^13.0.0
         version: 13.0.0(@types/node@26.6.6)(supports-color@8.1.1)
@@ -2446,9 +2446,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  mocha-helpers@11.0.1:
-    resolution: {integrity: sha512-86VosKdqUdfqlHxuwrenwzYsizcQ3J7lXRpMHklL4GFWlXke0+f3mlKpeASMKPGtnNcvgQVBUu6jl+SeydrlVw==}
+  mocha-helpers@12.1.0:
+    resolution: {integrity: sha512-0rCh3sT5y0BTGLse+av+sG9gYNNqsuc/3pA/XGLyLgJ5c3N+9+0aua9mlZP2IbWTB3gkXt+wVBsOBdfbFW3auA==}
     engines: {node: '>=22.11'}
+    peerDependencies:
+      mocha: ^11.7.1 || ^12.0.0
 
   mocha@11.8.0:
     resolution: {integrity: sha512-VyCeUdGN3A9lmCTTgG4yuvY9ixxaDk+xt2R/7/+1AP6EqNG+G9OKkzBwhVtVYoNX8YsxNSgAl8mOv3IAeOpFbw==}
@@ -6209,7 +6211,7 @@ snapshots:
 
   mkdirp@1.0.4: {}
 
-  mocha-helpers@11.0.1:
+  mocha-helpers@12.1.0(mocha@11.8.0):
     dependencies:
       callsites: 3.1.0
       commondir: 1.0.1
