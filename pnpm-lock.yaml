@@ -18,8 +18,8 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
       '@kellyselden/node-template':
-        specifier: 7.8.0
-        version: 7.8.0
+        specifier: 7.9.0
+        version: 7.9.0
       chai:
         specifier: ^4.5.0
         version: 4.5.0
@@ -418,8 +418,8 @@ packages:
     resolution: {integrity: sha512-IfnGrmh9Us3uiNrzXdbuam3zhsvFwm/d7sQNcI2MvVyTHAa99lYtgVbTOLwYdQjsN5GmDSmGa8FstZL+9NdZOA==}
     engines: {node: '>=22.11'}
 
-  '@kellyselden/node-template@7.8.0':
-    resolution: {integrity: sha512-7cZcRSrs1+hBB3zxyWcG+pGlisSd9v5+YeOhjmQ9PjFA9XvL3uba90GihXp80695jn6Cn5c6UZu6OYnri2mbMQ==}
+  '@kellyselden/node-template@7.9.0':
+    resolution: {integrity: sha512-g5avIR6mCDy6wCGA8VLLSc8pSSE9d+pHXY/As0En2/WBkGusk9g23kIt+c7ZVPT77y6HozQo6RJGMdMUUXjmrQ==}
     engines: {node: '>=22.11'}
 
   '@nodelib/fs.scandir@2.1.5':
@@ -3980,7 +3980,7 @@ snapshots:
       - eslint
       - typescript
 
-  '@kellyselden/node-template@7.8.0': {}
+  '@kellyselden/node-template@7.9.0': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
