@@ -15,8 +15,8 @@ importers:
         specifier: ^21.2.2
         version: 21.2.4
       '@kellyselden/eslint-config':
-        specifier: ^2.5.0
-        version: 2.5.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
+        specifier: ^3.0.0
+        version: 3.0.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
       '@kellyselden/node-template':
         specifier: 7.8.0
         version: 7.8.0
@@ -414,8 +414,8 @@ packages:
   '@isaacs/string-locale-compare@1.1.0':
     resolution: {integrity: sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==}
 
-  '@kellyselden/eslint-config@2.5.0':
-    resolution: {integrity: sha512-IfnGrmh9Us3uiNrzXdbuam3zhsvFwm/d7sQNcI2MvVyTHAa99lYtgVbTOLwYdQjsN5GmDSmGa8FstZL+9NdZOA==}
+  '@kellyselden/eslint-config@3.0.1':
+    resolution: {integrity: sha512-jTNmrYwhyMUkeWNeKRaqobfyveqOH5V20As26oet3oWQwhEgelgW5WkyLZC3TWAOfts4v9gqaSowLbOEgJmyYw==}
     engines: {node: '>=22.11'}
 
   '@kellyselden/node-template@7.8.0':
@@ -586,9 +586,6 @@ packages:
 
   '@types/fs-extra@9.0.13':
     resolution: {integrity: sha512-nEnwB++1u5lVDM2UI4c1+5R+FYaKfaAzS4OococimjVm3nQw3TuzH5UNsocrcTBbhnerblyHj4A49qXbIiZdpA==}
-
-  '@types/glob@7.2.0':
-    resolution: {integrity: sha512-ZUxbzKl0IfJILTS6t7ip5fQQM/J3TJYubDm3nMbgubNNYS62eXeUpoLUC8/7fJNiFYHTrGPQn7hspDUzIHX3UA==}
 
   '@types/glob@8.1.0':
     resolution: {integrity: sha512-IO+MJPVhoqz+28h1qLAcBEH2+xHMK6MTyHJc7MTnnYb6wsoLR29POVGJ7LycmVXIqyy/4/2ShP5sUwTXuOwb/w==}
@@ -833,10 +830,6 @@ packages:
 
   array-ify@1.0.0:
     resolution: {integrity: sha512-c5AMf34bKdvPhQ7tBGhqkgKNUzMr4WUs+WDtC2ZUGOUncbxKMTvqxYctiseW3+L4bA8ec+GcZ6/A/FW4m8ukng==}
-
-  array-union@2.1.0:
-    resolution: {integrity: sha512-HGyxoOTYUyCM6stUe6EJgnd4EoewAI7zMdfqO+kGjnlZmBDz/cR5pf8r/cR4Wq60sL/p0IkcjUEEPwS3GFrIyw==}
-    engines: {node: '>=8'}
 
   arrify@1.0.1:
     resolution: {integrity: sha512-3CYzex9M9FGQjCGMGyi6/31c8GJbgb0qGyrx5HWxPd0aCwh4cB2YjMb2Xf9UuoogrMrlO9cTqnB5rI5GHZTcUA==}
@@ -1345,17 +1338,21 @@ packages:
     resolution: {integrity: sha512-reYkTUJAZb9gUuZ2RvVCNhVHdg62RHnJ7WJl8ftMi4diZ6NWlciOzQN88pUhSELEwflJht4oQDv0F0BMlwaYtA==}
     engines: {node: '>=8'}
 
+  detect-indent@7.0.2:
+    resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
+    engines: {node: '>=12.20'}
+
   detect-newline@3.1.0:
     resolution: {integrity: sha512-TLz+x/vEXm/Y7P7wn1EJFNLxYpUD4TgMosxY6fAVJUnJMbupHBOncxyWUG9OpTaH9EBD7uFI5LfEgmMOc54DsA==}
     engines: {node: '>=8'}
 
+  detect-newline@4.0.1:
+    resolution: {integrity: sha512-qE3Veg1YXzGHQhlA6jzebZN2qVf6NX+A7m7qlhCGG30dJixrAQhYOsJjsnBjJkCSmuOPpCk30145fr8FV0bzog==}
+    engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
+
   diff@7.0.0:
     resolution: {integrity: sha512-PJWHUb1RFevKCwaFA9RlG5tCd+FO5iRh9A8HEtkmBH2Li03iJriB6m6JIN4rGz3K3JLawI7/veA1xzRKP6ISBw==}
     engines: {node: '>=0.3.1'}
-
-  dir-glob@3.0.1:
-    resolution: {integrity: sha512-WkrWp9GR4KXfKGYzOLmTuGVi1UWFfws377n9cc55/tb6DuqyF6pcQ5AbiHEshaDpY9v6oaSr2XCDidGmMwdzIA==}
-    engines: {node: '>=8'}
 
   dot-prop@5.3.0:
     resolution: {integrity: sha512-QM8q3zDe58hqUqjraQOmzZ1LIH9SWQJTlEKCH4kJ2oQvLZk7RbQXvtDM2XEq3fwkV9CCvvH4LA0AV+ogFsBM2Q==}
@@ -1464,12 +1461,12 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-sane-node@7.6.0:
-    resolution: {integrity: sha512-Mv/s7vD+ctp7h1gCnx0fvb0wIKW6c1tZozbHDLUYQmqXyeU5EIJrXqtPfnP8A84xOAN1twF83ao0q2CuhZLXQw==}
+  eslint-config-sane-node@8.1.0:
+    resolution: {integrity: sha512-mHrZTF1WfHm3AVqPXGLerP90ebaRrwy/dkDseGNOmUD5q4N5H96QuHr069OAjkKgONRN3NzTMyvENmu4KlkKuA==}
     engines: {node: '>=22.11'}
 
-  eslint-config-sane@5.5.0:
-    resolution: {integrity: sha512-0QJo/eH8U7DeeNREsVCC+BmIEYQrA14dNq/wA5YV+ryw8VvDmUcDf89QjQEimGYX7HyR/HncXML93otJLMX5IQ==}
+  eslint-config-sane@6.0.0:
+    resolution: {integrity: sha512-ZEvHEzeSWBiwXRJxSX/zDJbOglBCJschdzDInCHdtG+fevanVONLzny1TNk/yTFCzoUgbLaMKgDy3AuV0BsSDQ==}
     engines: {node: '>=22.11'}
 
   eslint-plugin-es-x@7.8.0:
@@ -1478,17 +1475,16 @@ packages:
     peerDependencies:
       eslint: '>=8'
 
-  eslint-plugin-json-files@6.1.0:
-    resolution: {integrity: sha512-DyXpT/RNPGUpsFaRjYVrcJLXS6nU94C8DmKwsdev2Nw+1+Af67msmmH5Jg4iuZLIJ05MKsXvpFmc//sF1+qU3Q==}
+  eslint-plugin-json-files@7.4.0:
+    resolution: {integrity: sha512-9wRhwehgMpl+SutlF9lk4FKpn+1vpivqwD5vNi9XYt9tuZmg6x4FcnyVcJ7gSJ6lUv+XdChR9oapT9kv6JVSCg==}
     engines: {node: '>=22.11'}
     peerDependencies:
-      eslint: '>=5'
+      eslint: '>=9'
 
-  eslint-plugin-mocha@10.5.0:
-    resolution: {integrity: sha512-F2ALmQVPT1GoP27O1JTZGrV9Pqg8k79OeIuvw63UxMtQKREZtmkK1NFgkZQ2TW7L2JSSFKHFPTtHu5z8R9QNRw==}
-    engines: {node: '>=14.0.0'}
+  eslint-plugin-mocha@11.3.0:
+    resolution: {integrity: sha512-anENwrIwmdvunmmssjMn5a4nTd+mYMkqBlwjksxOECcIThLNhefWJIiTWY7pY/arMQFjNwHQjVOZb6pQ9PrLjg==}
     peerDependencies:
-      eslint: '>=7.0.0'
+      eslint: '>=9.0.0'
 
   eslint-plugin-n@17.24.0:
     resolution: {integrity: sha512-/gC7/KAYmfNnPNOb3eu8vw+TdVnV0zhdQwexsw6FLXbhzroVj20vRn2qL8lDWDGnAQ2J8DhdfvXxX9EoxvERvw==}
@@ -1503,16 +1499,6 @@ packages:
   eslint-scope@8.4.0:
     resolution: {integrity: sha512-sNXOfKCn74rt8RICKMvJS7XKV/Xk9kA7DyJr8mJik3S7Cwgy3qlkkmyS2uQB3jiJg6VNdZd/pDBJu0nvG2NlTg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  eslint-utils@3.0.0:
-    resolution: {integrity: sha512-uuQC43IGctw68pJA1RgbQS8/NP7rch6Cwd4j3ZBtgo4/8Flj4eGE7ZYSZRN3iq5pVUv6GPdW5Z1RFleo84uLDA==}
-    engines: {node: ^10.0.0 || ^12.0.0 || >= 14.0.0}
-    peerDependencies:
-      eslint: '>=5'
-
-  eslint-visitor-keys@2.1.0:
-    resolution: {integrity: sha512-0rSmRBzXgDzIsD6mGdJgevzgezI534Cer5L/vyMX0kHzT/jiB43jRhd9YUlMGYLQy2zprNmoT8qasCGtY+QaKw==}
-    engines: {node: '>=10'}
 
   eslint-visitor-keys@3.4.3:
     resolution: {integrity: sha512-wpc+LXeiyiisxPlEkUzU6svyS1frIO3Mgxj1fdy7Pm8Ygzguax2N3Fa/D/ag1WqbOprdI+uY6wMUl8/a2G+iag==}
@@ -1738,8 +1724,8 @@ packages:
     resolution: {integrity: sha512-yVHxnsU73/gZtY+3CrrJ2crNNLnHOOJjdVos/zKmzrkmHDyT2aoRKKr1h8geZocIrbzoIU7irs7b2/Ay6e1nwQ==}
     engines: {node: '>=22.11'}
 
-  git-hooks-list@1.0.3:
-    resolution: {integrity: sha512-Y7wLWcrLUXwk2noSka166byGCvhMtDRpgHdzCno1UQv/n/Hegp++a2xBWJL1lJarnKD3SWaljD+0z1ztqxuKyQ==}
+  git-hooks-list@4.3.1:
+    resolution: {integrity: sha512-9+CgrTEyS+PgFKgK11sdyvrL8af34WhAsA9xLQcrFoQAUlzMuNuIUjHlADxC9vxFgzmDeCRfUuUEYOaF/zKVeQ==}
 
   git-raw-commits@3.0.0:
     resolution: {integrity: sha512-b5OHmZ3vAgGrDn/X0kS+9qCfNKWe4K/jFnhwzVWWg0/k5eLa3060tZShrRg8Dja5kPc+YjS0Gc6y7cRr44Lpjw==}
@@ -1806,10 +1792,6 @@ packages:
     resolution: {integrity: sha512-NBcGGFbBA9s1VzD41QXDG+3++t9Mn5t1FpLdhESY6oKY4gYTFpX4wO3sqGUa0Srjtbfj3szX0RnemmrVRUdULA==}
     engines: {node: '>=10'}
 
-  globals@13.24.0:
-    resolution: {integrity: sha512-AhO5QUcj8llrbG09iWhPU2B204J1xnPeL8kQmVorSsy+Sjj1sk8gIyh6cUocGmH4L0UuhAJy+hJMRA4mgA4mFQ==}
-    engines: {node: '>=8'}
-
   globals@14.0.0:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
@@ -1821,10 +1803,6 @@ packages:
   globals@16.5.0:
     resolution: {integrity: sha512-c/c15i26VrJ4IRt5Z89DnIzCGDn9EcebibhAOjw5ibqEHsE1wLUgkPn9RDmNcUKyU87GeaL633nyJ+pplFR2ZQ==}
     engines: {node: '>=18'}
-
-  globby@10.0.0:
-    resolution: {integrity: sha512-3LifW9M4joGZasyYPz2A1U74zbC/45fvpXUvO/9KbSa+VV0aGZarWkfdgKyR9sExNP0t0x0ss/UMJpNpcaTspw==}
-    engines: {node: '>=8'}
 
   globrex@0.1.2:
     resolution: {integrity: sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==}
@@ -2763,10 +2741,6 @@ packages:
     resolution: {integrity: sha512-T2ZUsdZFHgA3u4e5PfPbjd7HDDpxPnQb5jN0SrDsjNSuVXHJqtwTnWqG0B1jZrgmJ/7lj1EmVIByWt1gxGkWvg==}
     engines: {node: '>=4'}
 
-  path-type@4.0.0:
-    resolution: {integrity: sha512-gDKb8aZMDeD/tZWs9P6+q0J9Mwkdl6xMV8TjnGP3qJVJ06bdMgkbBlLU8IdfOsIsFz2BW1rNVT3XuNEl8zPAvw==}
-    engines: {node: '>=8'}
-
   pathval@1.1.1:
     resolution: {integrity: sha512-Dp6zGqpTdETdR63lehJYPeIOqpiNBNtc7BpWSLrOje7UaIsE5aY92r/AunQA7rsXvet3lrJ3JnZX29UPTKXyKQ==}
 
@@ -2851,9 +2825,6 @@ packages:
   quick-lru@4.0.1:
     resolution: {integrity: sha512-ARhCpm70fzdcvNQfPoy49IaanKkTlRWF2JMzqhcJbhSFRZv7nPTvZJdcY7301IPmvW+/p0RgIWnQDLJxifsQ7g==}
     engines: {node: '>=8'}
-
-  rambda@7.5.0:
-    resolution: {integrity: sha512-y/M9weqWAH4iopRd7EHDEQQvpFPHj1AA3oHozE9tfITHUtTR7Z9PSlIRRG2l1GuW7sefC1cXFfIcF+cgnShdBA==}
 
   randombytes@2.1.0:
     resolution: {integrity: sha512-vYl3iOX+4CKUWuxGi9Ukhie6fsqXqS9FE2Zaic4tNFD2N2QQaXOMFbuKK4QmDHC0JO6B1Zp41J0LpT0oR68amQ==}
@@ -3060,10 +3031,6 @@ packages:
     resolution: {integrity: sha512-endqECJkfhozrXMK5ngu/UAA0xVcVEFdnHJCElGaExypjW+HK5i6zu3NteLoaX/iFbRUbC3+DjttQs0GARr+5w==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  slash@3.0.0:
-    resolution: {integrity: sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==}
-    engines: {node: '>=8'}
-
   smart-buffer@4.2.0:
     resolution: {integrity: sha512-94hK0Hh8rPqQl2xXc3HsaBoOXKV20MToPkcXvwbISWLEs+64sBq5kFgn2kJDHb1Pry9yrP0dxrCI9RRci7RXKg==}
     engines: {node: '>= 6.0.0', npm: '>= 3.0.0'}
@@ -3080,11 +3047,12 @@ packages:
     resolution: {integrity: sha512-e0VyvkVTwVYViNovRkZ9aodhxVlyoMn7eJhVUPxZ+eK9P/7CBkxvvsBOHqFPEH416726W8tLXXXjKwqgTErrCQ==}
     engines: {node: '>= 10.0.0', npm: '>= 3.0.0'}
 
-  sort-object-keys@1.1.3:
-    resolution: {integrity: sha512-855pvK+VkU7PaKYPc+Jjnmt4EzejQHyhhF33q31qG8x7maDzkeFhAAThdCYay11CISO+qAMwjOBP+fPZe0IPyg==}
+  sort-object-keys@2.1.0:
+    resolution: {integrity: sha512-SOiEnthkJKPv2L6ec6HMwhUcN0/lppkeYuN1x63PbyPRrgSPIuBJCiYxYyvWRTtjMlOi14vQUCGUJqS6PLVm8g==}
 
-  sort-package-json@1.57.0:
-    resolution: {integrity: sha512-FYsjYn2dHTRb41wqnv+uEqCUvBpK3jZcTp9rbz2qDTmel7Pmdtf+i2rLaaPMRZeSVM60V3Se31GyWFpmKs4Q5Q==}
+  sort-package-json@4.2.1:
+    resolution: {integrity: sha512-il0DH6g0xvAu2QRIWoYk4DZr1ymc7+KppGyMnozJjP2QaWrezUsT18+FlZCObytoSMzenBP9I19lQzOmITv1Hw==}
+    engines: {node: '>=22'}
     hasBin: true
 
   source-map@0.6.1:
@@ -3971,11 +3939,11 @@ snapshots:
 
   '@isaacs/string-locale-compare@1.1.0': {}
 
-  '@kellyselden/eslint-config@2.5.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)':
+  '@kellyselden/eslint-config@3.0.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)':
     dependencies:
       '@eslint/config-helpers': 0.7.0
-      eslint-config-sane-node: 7.6.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
-      eslint-plugin-mocha: 10.5.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+      eslint-config-sane-node: 8.1.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
+      eslint-plugin-mocha: 11.3.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
     transitivePeerDependencies:
       - eslint
       - typescript
@@ -4224,11 +4192,6 @@ snapshots:
     dependencies:
       '@types/node': 26.6.6
 
-  '@types/glob@7.2.0':
-    dependencies:
-      '@types/minimatch': 5.1.2
-      '@types/node': 26.6.6
-
   '@types/glob@8.1.0':
     dependencies:
       '@types/minimatch': 5.1.2
@@ -4408,8 +4371,6 @@ snapshots:
   argue-cli@3.2.0: {}
 
   array-ify@1.0.0: {}
-
-  array-union@2.1.0: {}
 
   arrify@1.0.1: {}
 
@@ -4991,13 +4952,13 @@ snapshots:
 
   detect-indent@6.1.0: {}
 
+  detect-indent@7.0.2: {}
+
   detect-newline@3.1.0: {}
 
-  diff@7.0.0: {}
+  detect-newline@4.0.1: {}
 
-  dir-glob@3.0.1:
-    dependencies:
-      path-type: 4.0.0
+  diff@7.0.0: {}
 
   dot-prop@5.3.0:
     dependencies:
@@ -5104,17 +5065,17 @@ snapshots:
       eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
       semver: 7.8.5
 
-  eslint-config-sane-node@7.6.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2):
+  eslint-config-sane-node@8.1.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2):
     dependencies:
       '@eslint/config-helpers': 0.7.0
-      eslint-config-sane: 5.5.0
-      eslint-plugin-json-files: 6.1.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
+      eslint-config-sane: 6.0.0
+      eslint-plugin-json-files: 7.4.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-n: 17.24.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
     transitivePeerDependencies:
       - eslint
       - typescript
 
-  eslint-config-sane@5.5.0:
+  eslint-config-sane@6.0.0:
     dependencies:
       '@eslint/config-helpers': 0.7.0
       '@eslint/js': 9.39.5
@@ -5127,22 +5088,20 @@ snapshots:
       eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
       eslint-compat-utils: 0.5.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
 
-  eslint-plugin-json-files@6.1.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1)):
+  eslint-plugin-json-files@7.4.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1)):
     dependencies:
       ajv: 8.20.0
       better-ajv-errors: 3.0.3(ajv@8.20.0)
       eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
       fast-glob: 3.3.3
-      requireindex: 1.2.0
       semver: 7.8.5
-      sort-package-json: 1.57.0
+      sort-package-json: 4.2.1
 
-  eslint-plugin-mocha@10.5.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1)):
+  eslint-plugin-mocha@11.3.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1)):
     dependencies:
+      '@eslint-community/eslint-utils': 4.10.1(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
       eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
-      eslint-utils: 3.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))
-      globals: 13.24.0
-      rambda: 7.5.0
+      globals: 15.15.0
 
   eslint-plugin-n@17.24.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2):
     dependencies:
@@ -5167,13 +5126,6 @@ snapshots:
     dependencies:
       esrecurse: 4.3.0
       estraverse: 5.3.0
-
-  eslint-utils@3.0.0(eslint@9.39.5(jiti@2.7.0)(supports-color@8.1.1)):
-    dependencies:
-      eslint: 9.39.5(jiti@2.7.0)(supports-color@8.1.1)
-      eslint-visitor-keys: 2.1.0
-
-  eslint-visitor-keys@2.1.0: {}
 
   eslint-visitor-keys@3.4.3: {}
 
@@ -5478,7 +5430,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  git-hooks-list@1.0.3: {}
+  git-hooks-list@4.3.1: {}
 
   git-raw-commits@3.0.0:
     dependencies:
@@ -5559,26 +5511,11 @@ snapshots:
     dependencies:
       ini: 2.0.0
 
-  globals@13.24.0:
-    dependencies:
-      type-fest: 0.20.2
-
   globals@14.0.0: {}
 
   globals@15.15.0: {}
 
   globals@16.5.0: {}
-
-  globby@10.0.0:
-    dependencies:
-      '@types/glob': 7.2.0
-      array-union: 2.1.0
-      dir-glob: 3.0.1
-      fast-glob: 3.3.3
-      glob: 7.2.3
-      ignore: 5.3.2
-      merge2: 1.4.1
-      slash: 3.0.0
 
   globrex@0.1.2: {}
 
@@ -6663,8 +6600,6 @@ snapshots:
     dependencies:
       pify: 3.0.0
 
-  path-type@4.0.0: {}
-
   pathval@1.1.1: {}
 
   picocolors@1.1.1: {}
@@ -6718,8 +6653,6 @@ snapshots:
   queue-microtask@1.2.3: {}
 
   quick-lru@4.0.1: {}
-
-  rambda@7.5.0: {}
 
   randombytes@2.1.0:
     dependencies:
@@ -6930,8 +6863,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  slash@3.0.0: {}
-
   smart-buffer@4.2.0: {}
 
   socks-proxy-agent@7.0.0(supports-color@8.1.1):
@@ -6955,16 +6886,17 @@ snapshots:
       ip-address: 10.7.5
       smart-buffer: 4.2.0
 
-  sort-object-keys@1.1.3: {}
+  sort-object-keys@2.1.0: {}
 
-  sort-package-json@1.57.0:
+  sort-package-json@4.2.1:
     dependencies:
-      detect-indent: 6.1.0
-      detect-newline: 3.1.0
-      git-hooks-list: 1.0.3
-      globby: 10.0.0
-      is-plain-obj: 2.1.0
-      sort-object-keys: 1.1.3
+      detect-indent: 7.0.2
+      detect-newline: 4.0.1
+      git-hooks-list: 4.3.1
+      is-plain-obj: 4.1.0
+      semver: 7.8.5
+      sort-object-keys: 2.1.0
+      tinyglobby: 0.2.17
 
   source-map@0.6.1: {}
 
